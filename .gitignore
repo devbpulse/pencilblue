@@ -1,7 +1,6 @@
 .jshintrc
 .project
 .idea
-.vscode
 public/media/
 public/docs/
 public/bower_components/
@@ -33,3 +32,4 @@ config.js
 
 npm-debug.log
 **/bower_components
+config.bat
