@@ -61,7 +61,7 @@
     "node": ">=4"
   },
   "scripts": {
-    "start": "node pencilblue.js",
+    "start": "node init && node pencilblue.js",
     "test": "istanbul cover ./node_modules/mocha/bin/_mocha -- -R spec --recursive ./test/lib"
   },
   "license": "GPL-3.0",
